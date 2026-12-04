@@ -72,10 +72,10 @@ Address:
 ## 6) Recommendation (4–6 bullets)
 Each bullet should name the issue and the action, with brief justification.
 
-- **R1 —** 
-- **R2 —** 
-- **R3 —** 
-- **R4 —** 
+- **R1 —** Stop letting the AI automatically down-rank or reject CVs. This immediately protects BrightHire from breaking the Equality Act 2010 and UK GDPR while they fix the process.
+- **R2 —** Only use software to sort basic technical keywords (like Python or Git), and let trained HR staff make the actual shortlisting decisions—especially for career changers.
+- **R3 —** Do not retrain the model on the biased 10-year hiring history. Work with the vendor to remove age/university proxies and test the system regularly for fairness before using it again.
+- **R4 —** Stop using AI machine to chose candidates and sort CVs
 - *(optional)* **R5 —** 
 - *(optional)* **R6 —** 
 
