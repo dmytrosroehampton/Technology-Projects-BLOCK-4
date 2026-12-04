@@ -58,11 +58,17 @@ Address:
 - Where does existing law provide clarity or constraints?  
 - What ethical tensions remain after legal compliance?  
 - Short- and long-term social consequences?
-
-**Your analysis (8–12 bullet points):**
-- 
-- 
-
+**Your analysis (8–12 bullet points):** 
+- **Clear legal limits:** UK law (Equality Act 2010) clearly says age is a protected characteristic. Even if BrightHire didn’t mean to discriminate, using an AI that hurts older applicants (45+) is indirect discrimination, and saving HR time is not a valid legal excuse.
+- **Company responsibility:** BrightHire cannot blame the software vendor. Under the law, the employer is still responsible for how its hiring tools treat candidates.
+- **GDPR rules on automation:** Under UK GDPR (Article 22), candidates have the right not to be rejected purely by an automated system without real human review.
+- **Efficiency vs. fairness trade-off:** Leadership wants to save time because job applications doubled, so banning the AI completely creates a heavy workload for HR. However, keeping it as-is creates serious legal and PR risks.
+- **Why retraining on old data fails:** Simply retraining the AI on the same 10 years of company data won't fix the problem, because that history itself is biased toward younger graduates from a few universities.
+- **Hidden bias (proxies):** Even if HR removes "age" from the form, the AI can still guess someone's age or background from graduation dates, years of experience, or university names.
+- **Human automation bias:** Even when a human recruiter reviews the AI’s results, people often trust the computer's score too much instead of judging the CV independently.
+- **Short-term social impact:** Qualified older developers and career changers lose out on jobs right now, and BrightHire misses out on experienced talent.
+- **Long-term social impact:** If more tech companies use biased AI like this, it makes the industry less diverse, blocks people from non-elite universities, and normalises ageism in tech.
+  
 ## 6) Recommendation (4–6 bullets)
 Each bullet should name the issue and the action, with brief justification.
 
