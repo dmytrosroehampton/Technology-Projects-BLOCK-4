@@ -3,14 +3,14 @@
 > Fill in every section. Be precise, cite where relevant, and keep it concise.
 
 ## 0) Group & Roles
-- Group members: `Name A`, `Name B`, `Name C`
+- Group members: `John`, `Oleksii`, `Dmytro`
 - Roles (first half → second half):  
-  - Research Lead: `Name` → `Name`  
-  - Discussion Lead: `Name` → `Name`  
-  - Scribe & Synthesiser: `Name` → `Name`
+  - Research Lead: `Name` → `John`  
+  - Discussion Lead: `Name` → `Oleksii`  
+  - Scribe & Synthesiser: `Name` → `Dmytro`
 
 ## 1) Case Summary (≤150 words)
-- **Case title:** `CASE-X`
+- **Case title:** `CASE-1`
 - **One-sentence summary:**  
 - **Key context & facts (bullet points):**
   - 
