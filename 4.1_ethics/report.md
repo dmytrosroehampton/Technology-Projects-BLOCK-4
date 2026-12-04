@@ -81,11 +81,16 @@ Each bullet should name the issue and the action, with brief justification.
 
 ## 7) Implementation Notes (optional, ≤120 words)
 - Risks, mitigations, and any monitoring/assurance you propose.
+  - **Risks & Mitigations:** Suspending the AI tool creates a short-term workload spike for HR; this is mitigated by using automated, anonymised coding tests to filter applicants objectively without demographic bias. Another key risk is **automation bias** during human review, mitigated by hiding AI-generated scores and training recruiters on non-traditional career paths.
+- **Monitoring & Assurance:** HR and technical leads will track pass-through rates by age group (under 45 vs. 45+) and university tier at every recruitment stage. Any statistically significant disparity triggers an immediate pause and vendor audit, documented to demonstrate due diligence under UK GDPR and equality regulations.
 
 ## 8) Team Reflection (≤120 words)
 - What worked in collaboration and where you’d improve.
-
+Rotating roles halfway through ensured balanced participation. Dmytro and John established strong statutory evidence (Equality Act 2010, UK GDPR, ACM Code), while Oleksii structured our debate around the practical trade-off between HR’s doubled workload and legal compliance. Moving from a binary "ban vs. keep" debate to a phased, skills-first governance model produced much stronger recommendations.
 ---
 
 ### References
-
+- Association for Computing Machinery (ACM) (2018). *ACM Code of Ethics and Professional Conduct*. https://www.acm.org/code-of-ethics
+- Dastin, J. (2018). *Amazon scraps secret AI recruiting tool that showed bias against women*. Reuters. https://www.reuters.com/article/us-amazon-com-jobs-automation-insight-idUSKCN1MK08G
+- Information Commissioner's Office (ICO). *Rights related to automated decision making including profiling*. https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making-and-profiling/
+- UK Government (2010). *Equality Act 2010, Section 19*. https://www.legislation.gov.uk/ukpga/2010/15/section/19
